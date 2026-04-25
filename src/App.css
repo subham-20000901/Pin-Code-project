@@ -1,0 +1,44 @@
+.container{
+   width: 90%;
+   max-width: 500px;
+   margin:50px auto;
+}
+.inputBox{
+    width: 400px;
+    margin-bottom: 20px;
+    padding: 5px;
+}
+
+.lookupBtn{
+    padding: 5px 40px;
+}
+
+.output {
+    display:flex;
+    gap:30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.cards{
+    border: 1px solid black;
+    width:200px;
+    padding: 10px;
+}
+.searchWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: gray;
+}
+
+.filterBox {
+  width: 500px;
+  padding: 10px 10px 10px 35px; 
+  box-sizing: border-box;
+}
